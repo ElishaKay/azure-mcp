@@ -3,3 +3,8 @@ This repository is archived as of August 25, 2025.  Going forward, the Azure MCP
 Please see the following for more context:
 
 https://github.com/microsoft/mcp/blob/main/servers/Azure.Mcp.Server/README.md
+
+## Hosted deployment
+
+A hosted deployment is available on [Fronteir AI](https://fronteir.ai/mcp/azure-azure-mcp).
+
